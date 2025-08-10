@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url(/Background2.png);
+    color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px 0px 50px;
+    height: 70px;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.logo {
+    color: orange;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.links li {
+    font-size: 19px;
+    color: orange;
+}
+
+.icons {
+    display: flex;
+    gap: 35px;
+}
+
+.icons i {
+    color: black;
+    font-size: 25px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 60px; /* reduced from 150px */
+    margin-top: 80px;
+    flex-wrap: wrap; /* allow wrapping on smaller screens */
+    justify-content: center;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    padding-left: 240px;
+    align-items: start;
+}
+
+.left1 {
+    font-size: 30px;
+    font-style: italic;
+}
+
+.left2 {
+    font-size: 85px;
+    font-weight: 600;
+}
+
+.left3 {
+    font-size: 27px;
+    font-style: italic;
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.left4 {
+    border: 2px solid #fff;
+    padding: 5px 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.left4:hover {
+    background-color: orange;
+    color: black;
+    border-color: orange;
+}
+
+/* Food Image */
+.food {
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+#food {
+    background: url(/food.png);
+    width: 350px; /* reduced from 500px */
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+/* Food Thumbnails */
+.items {
+    display: flex;
+    padding-left: 150px;
+    margin-top: -50px;
+    gap: 20px;
+}
+
+#food1,
+#food2,
+#food3,
+#food4 {
+    border: 2px solid white;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+#food1 {
+    background: url(/food1.png);
+    background-size: cover;
+}
+#food2 {
+    background: url(/food2.png);
+    background-size: cover;
+}
+#food3 {
+    background: url(/food3.png);
+    background-size: cover;
+}
+#food4 {
+    background: url(/food4.png);
+    background-size: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .left {
+        padding-left: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left {
+        padding-left: 0;
+        align-items: center;
+    }
+
+    #food {
+        width: 250px;
+        height: 250px;
+    }
+
+    .items {
+        padding-left: 0;
+        justify-content: center;
+    }
+}
